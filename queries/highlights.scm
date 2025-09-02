@@ -30,7 +30,7 @@
 ; includes
 (list
   .
-  (unquoted_item) @keyword.control.import (#eq? @keyword.control.import "include")
+  (unquoted_item) @preproc (#eq? @preproc "include")
   .
   [
     (quoted_item)
@@ -55,8 +55,8 @@
 (quoted_item) @string
 
 ; aliases
-((unquoted_item) @string.special.symbol
-  (#match? @string.special.symbol "\\V@\\.\\+"))
+((unquoted_item) @symbol
+  (#match? @symbol "\\V@\\.\\+"))
 
 ; variables
 ((unquoted_item) @variable
